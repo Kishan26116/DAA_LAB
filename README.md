@@ -98,3 +98,16 @@ In this practical, we implemented Kruskal’s Algorithm to find the Minimum Span
 ## Conclusion
 
 Through this practical, we learned how Kruskal’s Algorithm can be used to connect all the vertices of a weighted graph with minimum total cost. We understood how sorting the edges and checking for cycles helps in building the Minimum Spanning Tree step by step.Implementing the algorithm in Python made the concept easier to understand, especially how the Find and Union operations help in deciding whether an edge can be safely added. Overall, this practical gave us a better understanding of greedy algorithms, Minimum Spanning Trees, and cycle detection.
+
+
+# Practical 5
+
+## Summary
+
+In this program, the 0/1 Knapsack problem is solved using Dynamic Programming. The program takes the weights, values and capacity as user input and finds the maximum value of items that can fit in the knapsack. It also calculates the execution time of the program.
+
+## Conclusion
+
+By implementing the Knapsack problem using Dynamic Programming, I learned how to use a DP table to solve an optimization problem efficiently. This approach avoids repeated calculations and helps find the maximum profit within the given capacity.
+
+
